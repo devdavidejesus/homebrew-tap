@@ -3,8 +3,8 @@ class BtcToolkit < Formula
 
   desc "Bitcoin CLI: read OP_RETURN, decode and verify transactions, validate addresses"
   homepage "https://github.com/devdavidejesus/btc-toolkit"
-  url "https://files.pythonhosted.org/packages/f3/e5/1455a58ae50f2ac0f727f2ead4a497d4c5cc02b5a7fefa030b5475cf4d2b/btc_toolkit-1.8.5.tar.gz"
-  sha256 "6df00065a02c64912cbac3ae364301f7a11722d03c613200757ffa9c98bd168a"
+  url "https://files.pythonhosted.org/packages/45/a7/38b9e0077e99cf5770781bb6a088faabfcee42960938ac020b3bf6e45ec7/btc_toolkit-1.9.0.tar.gz"
+  sha256 "d99854a89d63946efb6ac19a5c81c66f2258ce470daf429e4cfebf98ad622e5b"
   license "MIT"
 
   depends_on "python@3.15"
